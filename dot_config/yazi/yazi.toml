@@ -1,0 +1,36 @@
+[general]
+# 设置主界面主题为 dark 或 light
+theme = "dark"
+
+# 启动时的默认路径
+default_path = "~"
+
+# 是否启用自动保存配置
+auto_save_config = true
+
+[keybindings]
+# 自定义快捷键绑定
+quit = "q"        # 退出
+copy = "y"        # 复制文件
+paste = "p"       # 粘贴文件
+delete = "d"      # 删除文件
+
+[ui]
+# 界面相关配置
+preview_enabled = true     # 是否启用文件预览
+show_hidden_files = true   # 显示隐藏文件
+columns = 2                # 文件列表列数
+
+[search]
+# 搜索行为配置
+case_sensitive = false  # 搜索是否区分大小写
+search_timeout = 30     # 搜索超时时间（秒）
+
+[sorting]
+# 排序规则配置
+sort_by = "name" # 排序方式: name,size,date
+reverse_sort = false  # 是否反向排序
+
+[plugins]
+# 插件加载配置
+enabled_plugins = ["git", "archive"]
