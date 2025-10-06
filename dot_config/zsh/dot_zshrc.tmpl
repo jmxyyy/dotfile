@@ -1,0 +1,5 @@
+{{- if eq .chezmoi.os "darwin" -}}
+{{-   include "dot_config/zsh/.zshrc_darwin" -}}
+{{- else if eq .chezmoi.os "linux" -}}
+{{-   include "dot_config/zsh/.zshrc_linux" -}}
+{{- end -}}
